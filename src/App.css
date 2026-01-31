@@ -1,0 +1,48 @@
+.count {
+  margin-top: 8px;
+  text-align: right;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.safe {
+  color: green;
+}
+
+.warning {
+  color: orange;
+}
+
+.danger {
+  color: red;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+.container {
+  width: 540px;
+  padding: 35px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+textarea {
+  width: 95%;
+  height: 150px;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #4f46e5;
+}
